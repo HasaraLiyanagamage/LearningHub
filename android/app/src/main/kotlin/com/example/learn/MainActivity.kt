@@ -1,4 +1,4 @@
-package com.example.newlearninghub
+package com.example.learn
 
 import io.flutter.embedding.android.FlutterActivity
 

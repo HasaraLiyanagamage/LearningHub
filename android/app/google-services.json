@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "149110251344",
+    "project_id": "learn-a150e",
+    "storage_bucket": "learn-a150e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149110251344:android:6793e42cdb093db97b1655",
+        "android_client_info": {
+          "package_name": "com.example.learn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "149110251344-1pelieb7rqc41u0bqtfoh83ebg6c3m28.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.learn",
+            "certificate_hash": "c22ee1180d22836f5bad554206d202d7148ed6ab"
+          }
+        },
+        {
+          "client_id": "149110251344-0tondrq5rjt0edei97r29675qjm1mfod.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb48MYYVC7-1Xy0VeJifHg5x4Ult6mIhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "149110251344-0tondrq5rjt0edei97r29675qjm1mfod.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

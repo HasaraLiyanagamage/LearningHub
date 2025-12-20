@@ -1,6 +1,6 @@
 {
-    "name": "newlearninghub",
-    "short_name": "newlearninghub",
+    "name": "learn",
+    "short_name": "learn",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
